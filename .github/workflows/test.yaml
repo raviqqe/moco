@@ -18,7 +18,7 @@ jobs:
         working-directory: machine/rust
     steps:
       - uses: actions/checkout@v7.0.1
-      - uses: raviqqe/cargo-cache@v1.0.4
+      - uses: raviqqe/cargo-cache@v1.0.5
       - run: cargo build ${{ matrix.options }}
       - run: cargo fmt -- --check
       - run: cargo clippy ${{ matrix.options }} -- -D warnings
